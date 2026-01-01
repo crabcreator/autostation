@@ -1,0 +1,6 @@
+{
+    "basePrice": 50,
+    "stationGapPrice": 10,
+    "childMultiplier": 1.4,
+    "adultMultiplier": 1.7
+}
